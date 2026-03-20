@@ -1,0 +1,7 @@
+2026-03-20 20:19:15 | INFO     | primetrade.client.__init__:63 | BinanceClient initialized for testnet: https://testnet.binancefuture.com
+2026-03-20 20:19:16 | INFO     | primetrade.orders.get_current_price:193 | Fetched price for ETHUSDT: 2136.12
+2026-03-20 20:19:16 | INFO     | primetrade.orders.place_order:135 | Order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.1, 'price': 4000.0, 'stop_price': None}
+2026-03-20 20:19:16 | INFO     | primetrade.client.place_order:203 | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'newOrderRespType': 'RESULT', 'price': 4000.0, 'timeInForce': 'GTC'}
+2026-03-20 20:19:16 | INFO     | primetrade.client.place_order:205 | Order placed successfully: orderId=8582252093, status=NEW
+2026-03-20 20:19:16 | INFO     | primetrade.orders.place_order:163 | Order response: {'orderId': 8582252093, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'jlvwyfV0mF3iqPCJrKXNaC', 'price': '4000.00', 'avgPrice': '0.00', 'origQty': '0.100', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774018155827}
+2026-03-20 20:19:16 | INFO     | primetrade.orders.place_order:171 | Order 8582252093 completed with status: NEW

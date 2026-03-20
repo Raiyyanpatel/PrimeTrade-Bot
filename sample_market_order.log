@@ -1,0 +1,7 @@
+2026-03-20 20:17:56 | INFO     | primetrade.client.__init__:63 | BinanceClient initialized for testnet: https://testnet.binancefuture.com
+2026-03-20 20:17:57 | INFO     | primetrade.orders.get_current_price:193 | Fetched price for BTCUSDT: 70023.80
+2026-03-20 20:17:57 | INFO     | primetrade.orders.place_order:135 | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-03-20 20:17:57 | INFO     | primetrade.client.place_order:203 | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'newOrderRespType': 'RESULT'}
+2026-03-20 20:17:57 | INFO     | primetrade.client.place_order:205 | Order placed successfully: orderId=12899586570, status=FILLED
+2026-03-20 20:17:57 | INFO     | primetrade.orders.place_order:163 | Order response: {'orderId': 12899586570, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'VGZTZMrqcerE8ZpCff5gXP', 'price': '0.00', 'avgPrice': '70023.88000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQty': '0.010', 'cumQuote': '700.23880', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774018077162}
+2026-03-20 20:17:57 | INFO     | primetrade.orders.place_order:171 | Order 12899586570 completed with status: FILLED
